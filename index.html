@@ -6,6 +6,7 @@
     <title>De la cruz Garcia contadores</title>
 
     <style>
+        /* Configuracion general de la pagina */
         * {
             box-sizing: border-box;
         }
@@ -18,11 +19,13 @@
             color: #1B241F;
             position: relative;
             overflow-x: hidden;
+
+            /* Empuja el contacto hasta abajo */
             display: flex;
             flex-direction: column;
         }
 
-        /* Curva inferior izquierda */
+        /* Curva inferior izquierda (#6D957A) */
         body::before {
             content: "";
             position: fixed;
@@ -35,19 +38,20 @@
             z-index: -1;
         }
 
-        /* Curva superior derecha */
+        /* Curva superior derecha (#0C4D27) */
         body::after {
             content: "";
             position: fixed;
             top: 0;
             right: 0;
-            width: 26vw;
-            height: 58vh;
-            background-color: #6D957A;
-            border-bottom-left-radius: 100% 95%;
+            width: 34vw;
+            height: 46vh;
+            background-color: #0C4D27;
+            border-bottom-left-radius: 95% 100%;
             z-index: -1;
         }
 
+        /* Encabezado centrado */
         .encabezado {
             text-align: center;
             padding: 35px 20px 20px;
@@ -67,6 +71,7 @@
             margin: 8px 0 0;
         }
 
+        /* Contenedor principal: servicios a la izquierda, logos a la derecha */
         .contenido {
             flex: 1;
             display: flex;
@@ -79,6 +84,7 @@
             padding: 20px 40px;
         }
 
+        /* Lista de servicios sin barra verde ni fondo */
         .servicios {
             flex: 1;
             padding: 20px 25px;
@@ -89,6 +95,7 @@
             font-size: 1.05rem;
         }
 
+        /* Columna de imagenes en el lateral derecho */
         .logos-derecha {
             display: flex;
             flex-direction: column;
@@ -105,6 +112,7 @@
             display: block;
         }
 
+        /* Contacto hasta la parte de abajo */
         .contacto {
             text-align: center;
             padding: 20px;
@@ -114,33 +122,26 @@
             background-color: rgba(244, 247, 245, 0.9);
             border-top: 2px solid #6D957A;
         }
-
-        @media (max-width: 768px) {
-            .contenido {
-                flex-direction: column;
-                padding: 20px;
-            }
-        }
     </style>
 </head>
 <body>
 
     <header class="encabezado">
-        <p class="titulo">DE LA CRUZ GARCIA CONTADORES</p>
+        <p class="titulo">De la cruz Garcia</p>
         <p class="eslogan">Caminamos juntos, crecemos juntos</p>
     </header>
 
     <main class="contenido">
         <section class="servicios">
-            <p>Contabilidad Financiera de personas físicas y morales</p>
-            <p>Régimen simplificado de confianza</p>
-            <p>Régimen General de ley</p>
+            <p>Contabilidad Financiera de personas fisicas y morales</p>
+            <p>Regimen simplificado de confianza</p>
+            <p>Regimen General de ley</p>
             <p>Arrendamiento</p>
             <p>Actividades empresariales</p>
-            <p>Cálculo de impuestos</p>
-            <p>Cálculo de nóminas</p>
-            <p>Asesoría en materia laboral</p>
-            <p>Determinación de Cuotas IMSS</p>
+            <p>Calculo de impuestos</p>
+            <p>Calculo de nominas</p>
+            <p>Asesoria en materia laboral</p>
+            <p>Determinacion de Cuotas IMSS</p>
             <p>Repse</p>
             <p>Siroc</p>
         </section>
@@ -152,8 +153,4 @@
     </main>
 
     <footer class="contacto">
-        <p>Contacto: joseantoniodelacruztapia73@gmail.com</p>
-    </footer>
-
-</body>
-</html>
+        <p>
